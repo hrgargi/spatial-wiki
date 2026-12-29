@@ -1,0 +1,21 @@
+{
+  "name": "Spatial Wiki",
+  "version": "0.1.0",
+  "author": "Pierre",
+  "language": "de",
+  "status": "online",
+  "articles": [
+    {
+      "id": "welcome",
+      "title": "Willkommen im Spatial Wiki",
+      "category": "Introduction",
+      "content": "Hallo aus der digitalen Welt! Dies ist unser erster dynamisch geladener Wissensartikel."
+    },
+    {
+      "id": "xr",
+      "title": "Extended Reality",
+      "category": "Technology",
+      "content": "XR ist der Oberbegriff für Virtual Reality, Augmented Reality und Mixed Reality."
+    }
+  ]
+}
